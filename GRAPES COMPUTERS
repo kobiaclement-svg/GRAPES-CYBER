@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grapes Cyber Cafe - Nanyuki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(rgba(13,71,161,0.8), rgba(21,101,192,0.8)),
+                        url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+            background-size: cover;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .services {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            color: #0d47a1;
+        }
+
+        .service-box {
+            display: inline-block;
+            width: 250px;
+            margin: 15px;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .contact {
+            background: #0d47a1;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer {
+            background: #08306b;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media(max-width:768px){
+            .service-box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Grapes Cyber Cafe</h1>
+    <p>Your Trusted Digital Service Partner in Nanyuki</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Fast, Reliable & Affordable Services</h1>
+    <p>We provide professional cyber and government services under one roof.</p>
+</section>
+
+<section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+        <h3>Printing & Photocopy</h3>
+        <p>High quality black & white and color printing services.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Scanning & Laminating</h3>
+        <p>Clear document scanning and lamination services.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>KRA Services</h3>
+        <p>KRA PIN registration, returns filing and eTIMS services.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>NTSA Services</h3>
+        <p>Driving license renewal & vehicle inspection booking.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Good Conduct</h3>
+        <p>Police clearance certificate application assistance.</p>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Location:</strong> Nanyuki Town</p>
+    <p><strong>Phone:</strong> +254 7XX XXX XXX</p>
+    <p><strong>Email:</strong> grapescafe@email.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Grapes Cyber Cafe | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
